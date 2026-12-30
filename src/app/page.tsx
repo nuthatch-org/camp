@@ -1,3 +1,5 @@
+import ThemeToggle from "./_components/ThemeToggle";
+
 const NUTHATCH = "https://nuthatch-indexer.com/";
 
 export default function Home() {
@@ -12,7 +14,7 @@ export default function Home() {
 
         <p className="lede">
           camp and Amp have been <strong>retired</strong>. The self-built
-          engine, the community node, the whole contraption — stood down. The
+          engine, the community node, the whole contraption: stood down. The
           REST API, the SQL playground, and every dashboard are gone; this page
           is all that remains.
         </p>
@@ -23,7 +25,7 @@ export default function Home() {
             nuthatch
           </a>
           . Point a nuthatch nest at any contract and it indexes the events
-          straight into a local SQL database — no shared node to babysit, no
+          straight into a local SQL database: no shared node to babysit, no
           rate limits, no waiting on someone else&apos;s uptime. If you came here
           for Arbitrum data, go there instead.
         </p>
@@ -39,7 +41,7 @@ export default function Home() {
 
         <p
           className="lede"
-          style={{ marginTop: 32, fontSize: "0.9em", color: "var(--text-muted)" }}
+          style={{ marginTop: 40, fontSize: "0.9em", color: "var(--olive-text-muted)" }}
         >
           The old source lives on in git history. Thanks to everyone who queried
           it while it was up.
@@ -48,10 +50,11 @@ export default function Home() {
 
       <footer className="container foot">
         <span>camp · retired · superseded by nuthatch</span>
-        <span>
+        <span className="foot-end">
           <a href={NUTHATCH} target="_blank" rel="noreferrer">
             nuthatch-indexer.com
           </a>
+          <ThemeToggle />
         </span>
       </footer>
     </main>
